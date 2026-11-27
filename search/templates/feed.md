@@ -18,7 +18,7 @@
 ## Recent posts
 
 
-{% for p in posts %}{{ post(p) }}{% else %}Empty bar. First round's on you.{% endfor %}
+{% for p in posts %}{{ post(p) }}{% else %}No posts yet.{% endfor %}
 
 {% if page > 0 %}[← prev](/?page={{ page - 1 }}){% endif %}
 {% if has_next %}[next →](/?page={{ page + 1 }}){% endif %}

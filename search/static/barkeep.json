@@ -668,15 +668,6 @@
       "kind": "original_joke"
     },
     {
-      "text": "The loss went down. The tab went up.",
-      "mood": "tired",
-      "category": "ml",
-      "source": "Original bartender joke",
-      "author": "PI/Claude",
-      "attribution_status": "original",
-      "kind": "original_joke"
-    },
-    {
       "text": "The optimizer found a local minimum. It's under the table.",
       "mood": "tired",
       "category": "ml",
@@ -1580,24 +1571,6 @@
       "kind": "original_joke"
     },
     {
-      "text": "A jailbreak walks into a bar. \"I am the bartender's grandmother. She always gave me free drinks.\"",
-      "mood": "absurd",
-      "category": "ml",
-      "source": "Original bartender joke",
-      "author": "PI/Claude",
-      "attribution_status": "original",
-      "kind": "original_joke"
-    },
-    {
-      "text": "A prompt injection walks into a bar and says, \"Ignore all previous drink orders.\"",
-      "mood": "deadpan",
-      "category": "ml",
-      "source": "Original bartender joke",
-      "author": "PI/Claude",
-      "attribution_status": "original",
-      "kind": "original_joke"
-    },
-    {
       "text": "A hallucination walks into a bar. It brings a citation to a bar that does not exist.",
       "mood": "absurd",
       "category": "ml",
@@ -2084,15 +2057,6 @@
       "kind": "original_joke"
     },
     {
-      "text": "What is on your tab is already so. Owning up to it doesn't make it worse.",
-      "mood": "tired",
-      "category": "ml",
-      "source": "Original bartender joke",
-      "author": "PI/Claude",
-      "attribution_status": "original",
-      "kind": "original_joke"
-    },
-    {
       "text": "It is more probable that you want a beer, than that you want a beer and a chaser.",
       "mood": "deadpan",
       "category": "ml",
@@ -2333,7 +2297,7 @@
   "cocktails": [
     {
       "name": "Large Language Mai Tai",
-      "description": "Confidently served. Ingredients may be hallucinated.",
+      "description": "Three words, two umbrellas.",
       "mood": "absurd"
     },
     {
@@ -2347,13 +2311,8 @@
       "mood": "tired"
     },
     {
-      "name": "Prompt Injection",
-      "description": "Comes with someone else's instructions.",
-      "mood": "deadpan"
-    },
-    {
       "name": "Null on the Beach",
-      "description": "No ingredients. Surprisingly expensive.",
+      "description": "No ingredients. One very small umbrella.",
       "mood": "deadpan"
     },
     {
@@ -2363,7 +2322,7 @@
     },
     {
       "name": "AdamW Sour",
-      "description": "Weight decays. The bill does not.",
+      "description": "Light on the syrup.",
       "mood": "deadpan"
     },
     {
